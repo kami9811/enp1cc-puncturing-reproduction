@@ -6,3 +6,5 @@ authors:
     given-names: Yuta
     orcid: "https://orcid.org/0009-0000-0460-968X"
 type: software
+version: 1.0.0
+repository-code: "https://github.com/kami9811/enp1cc-puncturing-reproduction"

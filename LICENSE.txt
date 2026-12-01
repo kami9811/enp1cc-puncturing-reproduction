@@ -1,0 +1,3 @@
+Copyright 2026 Yuta Kawakami. All rights reserved in the author's original material.
+
+Third-party material, if present, retains its original terms.
