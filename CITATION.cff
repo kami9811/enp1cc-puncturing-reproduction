@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the fixed revision of these verification programs used in your work."
+title: "Partner supports and punctures of binary nearly perfect covering codes: verification programs"
+authors:
+  - family-names: Kawakami
+    given-names: Yuta
+    orcid: "https://orcid.org/0009-0000-0460-968X"
+type: software

@@ -1,0 +1,59 @@
+=== small_lengths.py ===
+extension length 3 input codes 6 set of numbers of type A coordinates [2]
+extension length 5 input codes 40 set of numbers of type A coordinates [2]
+extension length 9 input codes 4 set of numbers of type A coordinates [1, 2]
+=== profiles.py ===
+Length 9 root 1: sorted Type I counts [0, 0, 0, 0, 0, 0, 0, 16, 16]
+Length 9 root 2: sorted Type I counts [2, 2, 2, 2, 2, 2, 2, 2, 16]
+Length 9 root 3: sorted Type I counts [0, 0, 0, 0, 0, 0, 8, 8, 16]
+Length 9 root 4: sorted Type I counts [0, 0, 0, 0, 4, 4, 4, 4, 16]
+Distinguished length-8 covers: 10
+Type I counts for Type C at length 8: [2, 4, 8]
+Coordinate derivative support and Walsh degree checked for 36 punctures.
+=== check-switch.py ===
+Hamming centers 2048 two disjoint switch regions [1024, 1024]
+partner supports (bit mask, number of pairs) {3: 1024, 5: 1024}
+even-extended pairs cover 65536 odd vertices punctured Type B words 4096
+punctured partners per word {1: 4096}
+=== coset_ranks.py ===
+Coset codimensions checked at m=4 for ranks [0, 1, 2, 3, 4].
+Coset codimensions checked at m=5 for ranks [0, 1, 2, 3, 4].
+Coset codimensions checked at m=9 for ranks [0, 1, 2, 3, 4].
+m=9: at most 131328 prescribed edges, combined codimension at least 26.
+=== ranks.py ===
+m 4 extension length 17 polynomial 11 check rank 8
+m 5 extension length 33 polynomial 19 check rank 10
+m 6 extension length 65 polynomial 37 check rank 12
+m 7 extension length 129 polynomial 67 check rank 14
+m 8 extension length 257 polynomial 131 check rank 16
+m 9 extension length 513 polynomial 283 check rank 18
+m 10 extension length 1025 polynomial 515 check rank 20
+m 11 extension length 2049 polynomial 1033 check rank 22
+m 12 extension length 4097 polynomial 2053 check rank 24
+=== fiber17.py ===
+H2 column labels: [1, 3, 2, 10, 11, 12, 13, 14, 15, 4, 5, 6, 7, 8, 9]
+Representative: 10922 switched centers per base code: 128
+Diamond equation verified at all 131072 vertices. Half size: 4096
+Type I partner counts per puncture: [128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 256, 1920]
+A=0, B=0, C=17. SHA256 of sorted even half as little-endian uint32: 0557219a4402369169d3f926e4251d37b6d710a4a3e941733949ab0f8d30be28
+=== allc17.py ===
+labels [1, 0, 2, 3, 10, 11, 12, 13, 14, 15, 4, 5, 6, 7, 8, 9]
+partner supports (zero-based) {(0, 1): 128, (0, 16): 128, (2, 16): 128, (3, 16): 128, (4, 16): 128, (5, 16): 128, (6, 16): 128, (7, 16): 128, (8, 16): 128, (9, 16): 128, (10, 16): 128, (11, 16): 128, (12, 16): 128, (13, 16): 128, (14, 16): 128, (15, 16): 128}
+coordinate 1 I 256 II 1792 C coverage histogram {1: 61440, 2: 4096}
+coordinate 2 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 3 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 4 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 5 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 6 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 7 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 8 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 9 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 10 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 11 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 12 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 13 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 14 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 15 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 16 I 128 II 1920 C coverage histogram {1: 61440, 2: 4096}
+coordinate 17 I 1920 II 128 C coverage histogram {2: 4096, 1: 61440}
+SHA256 sorted 32-bit little-endian words 891a95231dbcc93817f5d1566426ccefb3d811feba583cb34e3a6e3937a25f9b
